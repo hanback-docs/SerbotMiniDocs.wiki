@@ -10,7 +10,7 @@ from pop import *
 ## Class Camera
 > Camera
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`Camera(width=224, height=224, auto_load=True)` : Camera object
 
@@ -19,13 +19,13 @@ from pop import *
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` : camera height. default 224  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`auto_load` : set auto load
 
-**Methods**
+* **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`load()` :   
-&nbsp;&nbsp;&nbsp;&nbsp;`show()` : display camera image  
-&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : stop display camera image  
+    * `load()` :   
+    * `show()` : display camera image  
+    * `stop()` : stop display camera image  
 
-**Example**  
+* **Example**  
 
 ```python
 from pop import Camera
@@ -53,7 +53,7 @@ The code to import the Linear_Regression Class :
 from pop.AI import Linear_Regression
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`Linear_Regression(restore=False, ckpt_name="linear_regression_models")` : Linear Regression Object
 
@@ -61,30 +61,30 @@ from pop.AI import Linear_Regression
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`restore` : Load the recently trained model.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
 
-**Variables**
+* **Variables**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`X_data` : Input data for training and prediction. It must be a 1-Dimensional Array. (ex, [0, 1, 2, 3])  
 &nbsp;&nbsp;&nbsp;&nbsp;`Y_data` : Result data for training and prediction. It must be a 1-Dimensional Array. (ex, [0, 2, 4, 6])  
 
-**Methods**
+* **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, print_every=10)` : Train datasets as Linear Regression.
+    * `train(times=100, print_every=10)` : Train datasets as Linear Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=None)` : Predict as trained Linear Regression.
+    * `run(inputs=None)` : Predict as trained Linear Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`save(path=None)` : Save current model of this object.
+    * `save(path=None)` : Save current model of this object.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`load(path=None)` : Load a model in path.
+    * `load(path=None)` : Load a model in path.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
@@ -98,7 +98,7 @@ The code to import the Logistic_Regression Class :
 from pop.AI import Logistic_Regression
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`Logistic_Regression(input_size=1, restore=False, ckpt_name="logistic_regression_models")` : Logistic Regression Object
 
@@ -107,9 +107,9 @@ from pop.AI import Logistic_Regression
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`restore` : Load the recently trained model.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
 
-**Methods**
+* **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`loss_function(y_true, y_pred)` : loss_function.
+    * `loss_function(y_true, y_pred)` : loss_function.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y_true` : Ground truth.  
@@ -124,7 +124,7 @@ The code to import the Perceptron Class :
 from pop.AI import Perceptron
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`Perceptron(input_size, output_size=1, restore=False, ckpt_name="Perceptron_models", softmax=True, activation_function=None)` : Perceptron Object
 
@@ -136,30 +136,30 @@ from pop.AI import Perceptron
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`softmax` : Process output as Softmax Function. However, process as Sigmoid Function if output size is 1.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`activation_function` : Activation function when 'softmax' parameter is False.  
 
-**Variables**
+* **Variables**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`X_data` : Input data for training and prediction. It must be a 2-Dimensional Array. (ex, [ [0, 1], [3, 2] ])  
 &nbsp;&nbsp;&nbsp;&nbsp;`Y_data` : Result data for training and prediction. It must be a 2-Dimensional Array. (ex, [ [0], [1] ])  
 
-**Methods**
+* **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, print_every=10)` : Train datasets as Logistic Regression.
+    * `train(times=100, print_every=10)` : Train datasets as Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=None)` : Predict as trained Logistic Regression.
+    * `run(inputs=None)` : Predict as trained Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`save(path=None)` : Save current model of this object.
+    * `save(path=None)` : Save current model of this object.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`load(path=None)` : Load a model in path.
+    * `load(path=None)` : Load a model in path.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
@@ -173,7 +173,7 @@ The code to import the ANN Class :
 from pop.AI import ANN
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`ANN(input_size, hidden_size=10, output_size=1, restore=False, ckpt_name="ANN_models", softmax=True)` : Artifitial Neural Network Object
 
@@ -194,7 +194,7 @@ The code to import the DNN Class :
 from pop.AI import DNN
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`DNN(input_size, hidden_size=10, output_size=1, layer_level=3, restore=False, ckpt_name="DNN_models", softmax=True)` : Deep Neural Network Object
 
@@ -216,7 +216,7 @@ The code to import the CNN Class :
 from pop.AI import CNN
 ```
 
-**Initialization**
+* **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`CNN(input_size=[28,28], input_level=1, kernel_size=[3,3], kernel_count=32, strides=[1,1], hidden_size=128, output_size=1, conv_level=2, layer_level=1, restore=False, ckpt_name="CNN_models", softmax=True)` : Convolutional Neural Network Object
 
@@ -234,29 +234,29 @@ from pop.AI import CNN
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`softmax` : Process output as Softmax Function. However, process as Sigmoid Function if output size is 1.    
 
-**Variables**
+* **Variables**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`X_data` : Input data for training and prediction. It must be a 2-Dimensional Array. (ex, [ [0, 1], [3, 2] ])  
 &nbsp;&nbsp;&nbsp;&nbsp;`Y_data` : Result data for training and prediction. It must be a 2-Dimensional Array. (ex, [ [0], [1] ])  
 
-**Methods**
+* **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, batch=500, print_every=10)` : Train datasets as Logistic Regression.
+    * `train(times=100, batch=500, print_every=10)` : Train datasets as Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`batch` : The number of consecutive elements of the dataset to combine in a single batch.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=X_data, show=True)` : Predict as trained Logistic Regression.
+    * `run(inputs=X_data, show=True)` : Predict as trained Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`show` : Showing Image data.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`load_MNIST()` : Load dataset of MNIST and input them into X_data, Y_data.  
+    * `load_MNIST()` : Load dataset of MNIST and input them into X_data, Y_data.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`show_img(input)` : Show an image.  
+    * `show_img(input)` : Show an image.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`input` : Image data to show. It must be a 3-Dimensional Array.  
