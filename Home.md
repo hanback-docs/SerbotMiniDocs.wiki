@@ -345,4 +345,68 @@ from pop.AI import DQN
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Current states.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`boolean` : Type of return value.  
-  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`process_rewards()` :   
+
+
+------------------------
+## Class FaceNet
+> The FaceNet is a convolutional neural network class for face detection.  
+
+The code to import the FaceNet Class : 
+```python
+from pop.AI import FaceNet 
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`FaceNet(path=None)` : FaceNet Object
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to model file.  
+
+* **Methods**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`regist(label, data, cropped=True)` : Register the face.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`label` : Name to display when a face is detected.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`data` : Face image data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cropped` : Whether the face image is cropped. When this is False, find the face automatically and crop it.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs, cropped=True)` : Compare a detected face with a registered face.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data with face.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cropped` : Whether the face image is cropped. When this is False, find the face automatically and crop it.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`create_model()` :   
+
+------------------------
+## Class Pose_Estimation
+> The Pose_Estimation is a convolutional neural network class for optimal pose estimation.  
+
+The code to import the Pose_Estimation Class : 
+```python
+from pop.AI import Pose_Estimation 
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`Pose_Estimation(camera)` : Pose_Estimation Object
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`camera` : Camera object.  
+
+* **Methods**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`detect(value=None)` : Estimate pose with the loaded model.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` : Direct image data to be recognized. Used to recognize data other than the camera image currently assigned to the class.   
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`show()` : Whether or not to express results in graphic.  
