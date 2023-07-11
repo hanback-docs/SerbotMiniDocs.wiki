@@ -25,18 +25,7 @@ from pop import *
     * `load()` :   
     * `show()` : display camera image  
     * `stop()` : stop display camera image  
-
-* **Example**  
-
-```python
-from pop import Camera
-import time 
-
-cam = Camera()
-cam.show()
-time.sleep(5)
-cam.stop()
-```
+<br/>
 
 
 -----------
