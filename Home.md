@@ -272,7 +272,7 @@ from pop.AI import CNN
 
 ------------------------
 ## Class RNN
-> A simple Convolutional Neural Network class for many to many datasets. Inherited ANN.  
+> A simple Recurrent Neural Network class for many to many datasets. Inherited ANN.  
 
 The code to import the RNN Class : 
 ```python
@@ -307,4 +307,42 @@ from pop.AI import RNN
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 
+------------------------
+## Class DQN
+> A simple Deep Q-Network class. Inherited DQN.  
+
+The code to import the DQN Class : 
+```python
+from pop.AI import DQN
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`DQN(state_size, hidden_size=5, output_size=1, layer_level=1, restore=False, ckpt_name="DQN_models", softmax=True)` : Deep Q-Network Object
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`state_size` : Size of state data. Input the size of the lowest dimension.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`hidden_size` : Size of hidden layer.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`output_size` : Size of one dataset output.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`layer_level` : Number of hidden layer. (Depth of layer)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`restore` : Load the recently trained model.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`softmax` : Process output as Softmax Function. However, process as Sigmoid Function if output size is 1.    
+
+* **Methods**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`train(states, rewards, actions, times=1)` : Adjust the agent's weight.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`states` : Current state.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`rewards` : Rewards for action.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`action` : Options that the agent can take.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs, boolen=True)` : Predict the agent's behavior with current state.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Current states.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`boolean` : Type of return value.  
   
