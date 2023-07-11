@@ -455,7 +455,7 @@ from pop.CAN import Can
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`write(msg_id, buf, is_extended=False)` : Sends a message via can communication. This method's name in AIoT AutoCAR Prime X, AIoT SerBot Prime X is "write".  
+&nbsp;&nbsp;&nbsp;&nbsp;`write(msg_id, buf, is_extended=False)` : Sends a message via can communication.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`msg_id` : Number of Message ID.  
@@ -463,7 +463,7 @@ from pop.CAN import Can
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`is_extended` : Check if the set ID is extended id.  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read(timeOut=2)` : Recv a message via can communication. This method's name in AIoT AutoCAR Prime X, AIoT SerBot Prime X is "read".  
+&nbsp;&nbsp;&nbsp;&nbsp;`read(timeOut=2)` : Recv a message via can communication.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`timeOut` : Time to wait for message.    
@@ -508,10 +508,10 @@ from pop.CAN import OmniWheel
 &nbsp;&nbsp;&nbsp;&nbsp;`setObstacleRange(ultra_distance=20)` : Obstacle detection distance setting.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ultra_distance` : Ultrasonic sensor detection distance.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ultra_distance` : Ultrasonic sensor detection distance. Range is 20~180. From 21, obstacle function work.   
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`setPidControl(enable)` : Set PID Control.  
+&nbsp;&nbsp;&nbsp;&nbsp;`setPidControl(enable)` : Set PID Control. In motor speed 61~139, PID function do not work.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`enable` : True is enable. False is disable.  
