@@ -68,23 +68,23 @@ from pop.AI import Linear_Regression
 
 * **Methods**
 
-    * `train(times=100, print_every=10)` : Train datasets as Linear Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, print_every=10)` : Train datasets as Linear Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.
 
-    * `run(inputs=None)` : Predict as trained Linear Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=None)` : Predict as trained Linear Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 
-    * `save(path=None)` : Save current model of this object.
+&nbsp;&nbsp;&nbsp;&nbsp;`save(path=None)` : Save current model of this object.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
 
-    * `load(path=None)` : Load a model in path.
+&nbsp;&nbsp;&nbsp;&nbsp;`load(path=None)` : Load a model in path.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
@@ -109,7 +109,7 @@ from pop.AI import Logistic_Regression
 
 * **Methods**
 
-    * `loss_function(y_true, y_pred)` : loss_function.
+&nbsp;&nbsp;&nbsp;&nbsp;`loss_function(y_true, y_pred)` : loss_function.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y_true` : Ground truth.  
@@ -143,23 +143,23 @@ from pop.AI import Perceptron
 
 * **Methods**
 
-    * `train(times=100, print_every=10)` : Train datasets as Logistic Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, print_every=10)` : Train datasets as Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
 
-    * `run(inputs=None)` : Predict as trained Logistic Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=None)` : Predict as trained Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 
-    * `save(path=None)` : Save current model of this object.
+&nbsp;&nbsp;&nbsp;&nbsp;`save(path=None)` : Save current model of this object.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
 
-    * `load(path=None)` : Load a model in path.
+&nbsp;&nbsp;&nbsp;&nbsp;`load(path=None)` : Load a model in path.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
@@ -241,22 +241,22 @@ from pop.AI import CNN
 
 * **Methods**
 
-    * `train(times=100, batch=500, print_every=10)` : Train datasets as Logistic Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`train(times=100, batch=500, print_every=10)` : Train datasets as Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`times` : Number of training.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`batch` : The number of consecutive elements of the dataset to combine in a single batch.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print_every` : Training status printing cycle.  
 
-    * `run(inputs=X_data, show=True)` : Predict as trained Logistic Regression.
+&nbsp;&nbsp;&nbsp;&nbsp;`run(inputs=X_data, show=True)` : Predict as trained Logistic Regression.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`show` : Showing Image data.  
 
-    * `load_MNIST()` : Load dataset of MNIST and input them into X_data, Y_data.  
+&nbsp;&nbsp;&nbsp;&nbsp;`load_MNIST()` : Load dataset of MNIST and input them into X_data, Y_data.  
 
-    * `show_img(input)` : Show an image.  
+&nbsp;&nbsp;&nbsp;&nbsp;`show_img(input)` : Show an image.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`input` : Image data to show. It must be a 3-Dimensional Array.  
