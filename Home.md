@@ -533,7 +533,7 @@ from pop.CAN import OmniWheel
 &nbsp;&nbsp;&nbsp;&nbsp;`encoderDisable()` : Disable encoder broadcast.   
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`ultraEnable(self,sensor_id=0x07,time=0x00)` : Enable ultrasonic sensor broadcast.  
+&nbsp;&nbsp;&nbsp;&nbsp;`ultraEnable(sensor_id=0x07,time=0x00)` : Enable ultrasonic sensor broadcast.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sensor_id` : set broadcast data.  1 means enable. 0 means disable.   
@@ -546,16 +546,16 @@ from pop.CAN import OmniWheel
 &nbsp;&nbsp;&nbsp;&nbsp;`ultraDisable()` : Disable ultrasonic sensor broadcast.   
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`battEnable(time=0x00)` : Enable battery adc, NTC broadcast.  
+&nbsp;&nbsp;&nbsp;&nbsp;`battEnable(time=0x00)` : Enable battery volt, NTC broadcast.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` : set broadcast interval time.  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`battDisable(disable=[0x00,0x00])` : Disable battery adc, NTC broadcast.  
+&nbsp;&nbsp;&nbsp;&nbsp;`battDisable(disable=[0x00,0x00])` : Disable battery volt, NTC broadcast.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`disable` : [0] for adc, [1] for NTC. '0' means disable, '1' means enable.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`disable` : [0] for volt, [1] for NTC. '0' means disable, '1' means enable.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`imuEnable(sensor_id=0x7F,time=0x00)` : Enable IMU sensor broadcast.  
@@ -573,4 +573,76 @@ from pop.CAN import OmniWheel
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`imuDisable()` : Disable IMU sensor broadcast.   
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readStart()` : Start sensor read thread.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readStop()` : Stop sensor read thread.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readEncoder()` : Return encoder data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Front Encoder data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Left Encoder data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Right Encoder data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readUltra()` : Return ultrasonic sensor data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Rear ultrasonic sensor data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Left ultrasonic sensor data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Right ultrasonic sensor data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readAccel()` : Return IMU sensor accel data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Accel x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Accel y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Accel z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readMagnetic()` : Return IMU sensor magnetic data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Magnetic x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Magnetic y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Magnetic z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readGyro()` : Return IMU sensor gyro data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Gyro x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Gyro y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Gyro z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readEuler()` : Return IMU sensor euler data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Euler x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Euler y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Euler z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readGravity()` : Return IMU sensor gravity data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Gravity x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Gravity y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Gravity z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readQuat()` : Return IMU sensor quat data. list type.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Quat w data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Quat x data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Quat y data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3] : Quat z data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`read_imu_calibration()` : Return IMU sensor calibration result data. list type.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Cali mag data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Cali accel data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2] : Cali sys data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`readBattery()` : Return battery volt, NTC data. list type.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0] : Battery volt data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1] : Battery NTC data.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`setCallback(func, param=None)` : Set up callback function  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` : Battery volt data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` : Parameters passed to the Callback function , Default None.  
 <br/>
