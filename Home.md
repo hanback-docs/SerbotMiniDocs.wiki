@@ -646,3 +646,112 @@ from pop.CAN import OmniWheel
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` : Battery volt data.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` : Parameters passed to the Callback function , Default None.  
 <br/>
+
+
+-----------
+# Pop.Util
+
+Pop.Util is an easy and fast training library for robot control.  
+
+------------------
+## Function imshow
+
+The code to use the imshow method :   
+```python
+from pop.Util import imshow
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`imshow(title, image, width=300, height=300, mode='BGR')` : Display image.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`title` : Image title.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`image` : Image file name.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` : Width for show.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` : hHight for show.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`mode` : Mode for show. ('BGR' or 'rgb').  
+<br/>
+
+------------------
+## Function enable_imshow
+
+The code to use the enable_imshow method :   
+```python
+from pop.Util import enable_imshow
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`enable_imshow()` : enable imshow method.  
+<br/>
+
+------------------
+## Function toMFCC
+
+The code to use the toMFCC method :   
+```python
+from pop.Util import toMFCC
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`toMFCC(file_path, duration=1., rate=8000)` : Convert to MFCC data.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`file_path` : Path of the file that convert to MFCC data.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`duration` : Duration of the file.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`rate` : Rate of the file.  
+<br/>
+
+------------------
+## Function one_hot
+
+The code to use the one_hot method :   
+```python
+from pop.Util import one_hot
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`one_hot(num, maxlen)` : one-hot encoding.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`num` : A Tensor of indices.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`maxlen` : A scalar defining the depth of the one hot dimension.  
+<br/>
+
+------------------
+## Function gstrmer
+
+The code to use the gstrmer method :   
+```python
+from pop.Util import gstrmer
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`gstrmer(width=640, height=480, fps=30, flip=0)` : Framework used to access the camera.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` : Camera width. default 640.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` : Camera height. default 480.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`fps` : Frame per second. default 30.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`flip` : Image flip method. default 0.  
+<br/>
+
+------------------
+## Function createIMG
+
+The code to use the createIMG method :   
+```python
+from pop.Util import createIMG
+```
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`createIMG(filename="img")` : Create image file.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`filename` : Name of the file.   
+<br/>
