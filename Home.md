@@ -41,7 +41,7 @@ cam.stop()
 
 # Pop.AI
 
-Pop.AI is easy and fast educational Library for artificial intelligence. This Library supports Linear Regression, Logistic Regression, Perceptron, Artificial Neural Network(ANN), Deep Neural Network(DNN), Convolutional Neural Network(CNN) and Deep Q-Network(DQN). In addition, it provides functions such as object detection, collision avoidance, road following, face detection, pose estimation using a camera.
+Pop.AI is easy and fast educational Library for artificial intelligence. This Library supports Linear Regression, Logistic Regression, Perceptron, Artificial Neural Network(ANN), Deep Neural Network(DNN), Convolutional Neural Network(CNN) and Deep Q-Network(DQN). In addition, it provides functions such as face detection, pose estimation using a camera.
 
 
 ------------------
