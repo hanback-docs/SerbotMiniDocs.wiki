@@ -1279,24 +1279,31 @@ from pop.Pilot import Track_Follow
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path of pre-collected dataset. default path "./track_dataset".  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`save_datasets(path=dataset_path)` : Load the previously collected dataset.  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path of pre-collected dataset. default path "./track_dataset".  
-<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`train(time=5, autosave=True)` : Train through the loaded dataset.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` : Learning count.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`autosave` : Whether to automatically save after learning.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`Load_model(path=MODEL_PATH)` : Load the saved model.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to model file.  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`save_model(path=MODEL_PATH)` : Save the model.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to model file.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`show()` : The camera screen and model prediction values are displayed on the screen.  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`train(time=5, autosave=True)` : Train through the loaded dataset.  
+&nbsp;&nbsp;&nbsp;&nbsp;`run(value=None, callback=None)` : Output the predicted value of the model.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` : Learning count.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`autosave` : Whether to automatically save after learning.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` : Direct image data to be recognized. Used to recognize data other than the camera image currently assigned to the class.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callback` : Callback method to process by passing the result value.  
 <br/>
