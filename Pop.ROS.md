@@ -3,23 +3,15 @@ Pop.ROS is an easy and fast training library for robot control.
 ------------------
 ## Class SLAM
 
-The code to use the SLAM method :   
-```python
-from pop.ROS import SLAM
-```
 
 * **Initialization**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`SLAM()` :   
-<br/>
+
 
 ------------------
 ## Class Dynamic_Window_Approach
 
-The code to use the Dynamic_Window_Approach method :   
-```python
-from pop.ROS import Dynamic_Window_Approach
-```
 
 * **Initialization**
 
@@ -82,3 +74,10 @@ from pop.ROS import Dynamic_Window_Approach
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`steer` :    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`distance` :    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`forward` :    
+<br/>
+
+* **Example**
+~~~python
+from pop.ROS import Dynamic_Window_Approach
+
+~~~
