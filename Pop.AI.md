@@ -5,10 +5,6 @@ Pop.AI is easy and fast educational Library for artificial intelligence. This Li
 ## Class Linear_Regression
 > A simple Linear Regression class for one to one datasets.  
 
-The code to import the Linear_Regression Class : 
-```python
-from pop.AI import Linear_Regression
-```
 
 * **Initialization**
 
@@ -48,6 +44,13 @@ from pop.AI import Linear_Regression
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import Linear_Regression
+ 
+~~~
 
 ------------------------
 ## Class Logistic_Regression
