@@ -13,9 +13,9 @@
 
 * **Methods**
 
-    * `load()` :   
-    * `show()` : display camera image  
-    * `stop()` : stop display camera image  
+&nbsp;&nbsp;&nbsp;&nbsp;`load()` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`show()` : display camera image  
+&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : stop display camera image  
 <br/>
 
 * **Example**
