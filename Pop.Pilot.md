@@ -3,10 +3,6 @@ Pop.Pilot is an easy and fast training library for robot control. This library c
 ------------------
 ## Class Driver
 
-The code to use the Driver method :   
-```python
-from pop.Pilot import Driver
-```
 
 * **Initialization**
 
@@ -71,13 +67,14 @@ from pop.Pilot import Driver
 &nbsp;&nbsp;&nbsp;&nbsp;`turnRight()` :   
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import Driver
+
+~~~
 ------------------
 ## Class joystick
 
-The code to use the joystick method :   
-```python
-from pop.Pilot import joystick
-```
 
 * **Initialization**
 
@@ -92,14 +89,16 @@ from pop.Pilot import joystick
 &nbsp;&nbsp;&nbsp;&nbsp;`show()` : Display joystick.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import joystick
+
+~~~
+
 ------------------
 ## Class SerBot
 > Class for easy control of AIoT SerBot Series.  
 
-The code to use the SerBot method :   
-```python
-from pop.Pilot import SerBot
-```
 
 * **Initialization**
 
@@ -264,15 +263,17 @@ from pop.Pilot import SerBot
 &nbsp;&nbsp;&nbsp;&nbsp;`getBattery()` : Return battery [volt, NTC] value.
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import SerBot
+
+~~~
+
 
 ------------------
 ## Class Data_Collector
 > Image data collection class for machine learning.  
 
-The code to import the Data_Collector Class :   
-```python
-from pop.Pilot import Data_Collector  
-```
 
 * **Initialization**
 
@@ -317,15 +318,17 @@ from pop.Pilot import Data_Collector
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`directory` : Path to save image file.
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import Data_Collector
+
+~~~
+
 
 ------------------
 ## Class Collision_Avoid
 > The Collision_Avoid is a convolutional neural network class for obstacle recognition.  
 
-The code to import the Collision_Avoid Class :   
-```python
-from pop.Pilot import Collision_Avoid 
-```
 
 * **Initialization**
 
@@ -372,15 +375,17 @@ from pop.Pilot import Collision_Avoid
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callback` : Callback method to process by passing the result value.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import Collision_Avoid
+
+~~~
+
 
 ------------------
 ## Class Object_Follow
 > The Object_Follow is a convolutional neural network class for optimal object recognition.  
 
-The code to import the Object_Follow Class :   
-```python
-from pop.Pilot import Object_Follow  
-```
 
 * **Initialization**
 
@@ -412,15 +417,17 @@ from pop.Pilot import Object_Follow
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callback` : Callback method to process by passing the result value.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Pilot import Object_Follow
+
+~~~
+
 
 ------------------
 ## Class Track_Follow
 > The Track_Follow is a neural network class designed with a convolutional neural network for track recognition.  
 
-The code to import the Track_Follow Class :   
-```python
-from pop.Pilot import Track_Follow  
-```
 
 * **Initialization**
 
@@ -465,3 +472,10 @@ from pop.Pilot import Track_Follow
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` : Direct image data to be recognized. Used to recognize data other than the camera image currently assigned to the class.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`callback` : Callback method to process by passing the result value.  
+<br/>
+
+* **Example**
+~~~python
+from pop.Pilot import Track_Follow
+
+~~~
