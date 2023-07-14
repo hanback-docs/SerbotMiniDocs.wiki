@@ -56,10 +56,6 @@ from pop.AI import Linear_Regression
 ## Class Logistic_Regression
 > A simple Logistic Regression class for many to one datasets. Inherited Linear_Regression class.  
 
-The code to import the Logistic_Regression Class : 
-```python
-from pop.AI import Logistic_Regression
-```
 
 * **Initialization**
 
@@ -77,15 +73,18 @@ from pop.AI import Logistic_Regression
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y_true` : Ground truth.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y_pred` : Prediction.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import Logistic_Regression
+ 
+~~~
 
 ------------------
 ## Class Perceptron
 > A simple Perceptron class for many to many datasets.  
 
-The code to import the Perceptron Class : 
-```python
-from pop.AI import Perceptron
-```
 
 * **Initialization**
 
@@ -129,15 +128,18 @@ from pop.AI import Perceptron
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`path` : Path to save.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import Perceptron
+ 
+~~~
 
 ------------------------
 ## Class ANN
 > A simple Artifitial Neural Network class for many to many datasets. Inherited Perceptron.  
 
-The code to import the ANN Class : 
-```python
-from pop.AI import ANN
-```
 
 * **Initialization**
 
@@ -150,15 +152,18 @@ from pop.AI import ANN
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`restore` : Load the recently trained model.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`softmax` : Process output as Softmax Function. However, process as Sigmoid Function if output size is 1.    
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import ANN
+ 
+~~~
 
 ------------------------
 ## Class DNN
 > A simple Deep Neural Network class for many to many datasets. Inherited ANN.  
 
-The code to import the DNN Class : 
-```python
-from pop.AI import DNN
-```
 
 * **Initialization**
 
@@ -172,15 +177,18 @@ from pop.AI import DNN
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`restore` : Load the recently trained model.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ckpt_name` : Custom model name for saving and loading.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`softmax` : Process output as Softmax Function. However, process as Sigmoid Function if output size is 1.    
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import DNN
+ 
+~~~
 
 ------------------------
 ## Class CNN
 > A simple Convolutional Neural Network class for many to many datasets. Inherited DNN.  
 
-The code to import the CNN Class : 
-```python
-from pop.AI import CNN
-```
 
 * **Initialization**
 
@@ -229,15 +237,18 @@ from pop.AI import CNN
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`input` : Image data to show. It must be a 3-Dimensional Array.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import CNN
+ 
+~~~
 
 ------------------------
 ## Class RNN
 > A simple Recurrent Neural Network class for many to many datasets. Inherited ANN.  
 
-The code to import the RNN Class : 
-```python
-from pop.AI import RNN
-```
 
 * **Initialization**
 
@@ -266,15 +277,18 @@ from pop.AI import RNN
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`inputs` : Data to predict.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import RNN
+ 
+~~~
 
 ------------------------
 ## Class DQN
 > A simple Deep Q-Network class. Inherited DQN.  
 
-The code to import the DQN Class : 
-```python
-from pop.AI import DQN
-```
 
 * **Initialization**
 
@@ -308,16 +322,18 @@ from pop.AI import DQN
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`process_rewards()` :   
+<br/>
 
+* **Example**
+~~~python
+from pop.AI import DQN
+ 
+~~~
 
 ------------------------
 ## Class FaceNet
 > The FaceNet is a convolutional neural network class for face detection.  
 
-The code to import the FaceNet Class : 
-```python
-from pop.AI import FaceNet 
-```
 
 * **Initialization**
 
@@ -344,15 +360,18 @@ from pop.AI import FaceNet
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`create_model()` :   
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import FaceNet
+ 
+~~~
 
 ------------------------
 ## Class Pose_Estimation
 > The Pose_Estimation is a convolutional neural network class for optimal pose estimation.  
 
-The code to import the Pose_Estimation Class : 
-```python
-from pop.AI import Pose_Estimation 
-```
 
 * **Initialization**
 
@@ -370,3 +389,10 @@ from pop.AI import Pose_Estimation
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`show()` : Whether or not to express results in graphic.  
+<br/>
+
+* **Example**
+~~~python
+from pop.AI import Pose_Estimation 
+ 
+~~~
