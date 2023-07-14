@@ -1,13 +1,7 @@
 -----------
-# Pop
-
-The code to import the whole of Pop Library:
-```python
-from pop import *
-```
+# Pop  
 
 -----------
-
 ## Class Camera
 > Camera
 
@@ -27,6 +21,16 @@ from pop import *
     * `stop()` : stop display camera image  
 <br/>
 
+* **Example**
+~~~python
+from pop import Camera
+import time 
+
+cam = Camera()
+cam.show()
+time.sleep(5)
+cam.stop()
+~~~
 
 -----------
 # Pop.AI
