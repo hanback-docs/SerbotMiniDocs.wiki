@@ -1,7 +1,4 @@
 -----------
-# Pop  
-
------------
 ## Class Camera
 > Camera
 
