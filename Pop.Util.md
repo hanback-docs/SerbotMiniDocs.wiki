@@ -3,12 +3,8 @@ Pop.Util is an easy and fast training library for robot control.
 ------------------
 ## Function imshow
 
-The code to use the imshow method :   
-```python
-from pop.Util import imshow
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`imshow(title, image, width=300, height=300, mode='BGR')` : Display image.  
 
@@ -20,28 +16,33 @@ from pop.Util import imshow
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`mode` : Mode for show. ('BGR' or 'rgb').  
 <br/>
 
+* **Example**
+~~~python
+from pop.Util import imshow
+
+~~~
+
+
 ------------------
 ## Function enable_imshow
 
-The code to use the enable_imshow method :   
-```python
-from pop.Util import enable_imshow
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`enable_imshow()` : enable imshow method.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Util import enable_imshow
+
+~~~
+
 ------------------
 ## Function toMFCC
 
-The code to use the toMFCC method :   
-```python
-from pop.Util import toMFCC
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`toMFCC(file_path, duration=1., rate=8000)` : Convert to MFCC data.  
 
@@ -51,15 +52,17 @@ from pop.Util import toMFCC
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`rate` : Rate of the file.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Util import toMFCC
+
+~~~
+
 ------------------
 ## Function one_hot
 
-The code to use the one_hot method :   
-```python
-from pop.Util import one_hot
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`one_hot(num, maxlen)` : one-hot encoding.  
 
@@ -68,15 +71,17 @@ from pop.Util import one_hot
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`maxlen` : A scalar defining the depth of the one hot dimension.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Util import one_hot
+
+~~~
+
 ------------------
 ## Function gstrmer
 
-The code to use the gstrmer method :   
-```python
-from pop.Util import gstrmer
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`gstrmer(width=640, height=480, fps=30, flip=0)` : Framework used to access the camera.  
 
@@ -87,17 +92,26 @@ from pop.Util import gstrmer
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`flip` : Image flip method. default 0.  
 <br/>
 
+* **Example**
+~~~python
+from pop.Util import gstrmer
+
+~~~
+
 ------------------
 ## Function createIMG
 
-The code to use the createIMG method :   
-```python
-from pop.Util import createIMG
-```
 
-* **Initialization**
+* **Method**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`createIMG(filename="img")` : Create image file.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`filename` : Name of the file.   
+<br/>
+
+* **Example**
+~~~python
+from pop.Util import createIMG
+
+~~~
