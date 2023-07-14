@@ -5,10 +5,6 @@ Pop.CAN is easy and fast educational Library for CAN Protocol. It supports can c
 ## Class Can
 > Class used whe using CAN interface.  
 
-The code to import the Can Class :   
-```python
-from pop.CAN import Can
-```
 
 * **Initialization**
 
@@ -35,16 +31,18 @@ from pop.CAN import Can
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`can_id` : Can message id.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`mask ` : Can filter mask.  
+<br/>
 
+* **Example**
+~~~python
+from pop.CAN import Can
+
+~~~
 
 ------------------
 ## Class OmniWheel
 > This class controls OmniWheel using Can communication.  
 
-The code to import the OmniWheel Class :   
-```python
-from pop.CAN import OmniWheel 
-```
 
 * **Initialization**
 
@@ -206,3 +204,10 @@ from pop.CAN import OmniWheel
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` : Battery volt data.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` : Parameters passed to the Callback function , Default None.  
+<br/>
+
+* **Example**
+~~~python
+from pop.CAN import OmniWheel
+
+~~~
