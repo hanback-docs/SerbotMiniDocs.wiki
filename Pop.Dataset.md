@@ -4,8 +4,6 @@ Pop.Dataset is an easy and fast training library for robot control.
 ------------------
 ## Function Collector
 
-The code to use the Collector method :   
-
 
 * **Method**
 
